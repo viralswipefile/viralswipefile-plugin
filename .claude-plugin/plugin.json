@@ -8,7 +8,7 @@
     "email": "hello@viralswipefile.com",
     "url": "https://viralswipefile.com"
   },
-  "homepage": "https://viralswipefile.com/mcp",
+  "homepage": "https://viralswipefile.com/docs/mcp",
   "repository": "https://github.com/viralswipefile/viralswipefile-plugin",
   "license": "MIT",
   "keywords": [
@@ -24,7 +24,7 @@
     "viral videos"
   ],
   "icon": "./assets/icon.png",
-  "documentationUrl": "https://viralswipefile.com/mcp",
+  "documentationUrl": "https://viralswipefile.com/docs/mcp",
   "supportUrl": "https://viralswipefile.com/contact",
   "privacyPolicyUrl": "https://viralswipefile.com/privacy",
   "termsOfServiceUrl": "https://viralswipefile.com/terms"

@@ -11,7 +11,7 @@ Explicit user instructions take priority over this guidance.
 ## Choose the requested path
 
 - For "set up", "get started" or "is it connected", call `list_niches` once
-  (it does not count toward the team's daily questions). If it returns
+  (it never counts toward the team's calls). If it returns
   niches, the connection works: say so and name a few niches from the
   result. Do not list them all.
 - If tools are unavailable or authentication fails, say the connection is not
@@ -35,6 +35,9 @@ Explicit user instructions take priority over this guidance.
   usually gets. Sorting by it finds outliers whatever the account's size.
 - Every tool is read-only. Signing in also lets it read the videos the
   user's team saved on viralswipefile.com.
+- When an answer has a `note` saying a list was cut short (the first few
+  results of a longer list, with the total) or a part was left out, tell the
+  user what the note says and link the pages it names.
 
 ## What it cannot do
 

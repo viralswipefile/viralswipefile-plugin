@@ -14,8 +14,8 @@ Explicit user instructions take priority over this workflow.
 exact niche or format:
 
 - call `search_library` with the user's words, or
-- call `list_niches` / `list_formats` and pick the closest match. They do
-  not count toward the team's daily questions, so use them freely.
+- call `list_niches` / `list_formats` and pick the closest match. They
+  never count toward the team's calls, so use them freely.
 
 For an app or brand (one featured in the videos), call `list_brands` and
 pass its slug as `brand`. A brand that is not listed has too few videos in
@@ -47,7 +47,9 @@ there is no further page for this account: narrow with filters or search
 words instead, and pass on any `note` the answer carries. `min_viral_factor` keeps
 only outliers, for example 4 or more. If a `days` window returns nothing,
 say so and widen it; the library holds past viral videos, so recent windows
-can be thin.
+can be thin. A `creator` the library lacks comes back `found: false` with
+the nearest handles it has and the calls to try (`next`): try those, and if
+none is them, say the library doesn't have that creator.
 
 ## 3. Quote every video with its basis
 
@@ -68,8 +70,8 @@ Then:
   read ("6 of the 20 top fitness videos are face close-up").
 - A missing figure is unavailable, not zero.
 - If a call answers with a message instead of results, saying the team has
-  used today's questions, pass it on as given, with when the count starts
-  again, and do not retry before then. It is not an error to work around.
+  no calls left, pass it on as given, with when the count starts again if
+  it says, and do not retry before then. It is not an error to work around.
 
 ## 4. Stop at the edge of the data
 
