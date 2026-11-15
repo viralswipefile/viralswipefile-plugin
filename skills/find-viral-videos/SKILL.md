@@ -18,8 +18,9 @@ exact niche or format:
   never count toward the team's calls, so use them freely.
 
 For an app or brand (one featured in the videos), call `list_brands` and
-pass its slug as `brand`. A brand that is not listed has too few videos in
-the library: say so rather than guessing.
+pass its slug as `brand`. A brand absent from the response may be outside the preview result cap or
+outside the published catalog. Do not guess why it is absent. A known slug
+or name can be passed directly to `get_brand`.
 
 If two niches fit, say which one you used. If nothing fits, say so and use
 `search` (2 to 4 plain words over hook, caption, description, niche, formats
@@ -33,7 +34,7 @@ closed list, so a topic like "home decor" is a `search`, with no `niche`.
 | A topic, brand or creator name, no exact slug | `search_library` |
 | Top videos in a niche, format, platform or period | `list_videos` (`sort: "viral"` by default) |
 | Most-viewed rather than most outsized | `list_videos` with `sort: "views"` |
-| Newest additions | `list_videos` with `sort: "recent"` |
+| Most recently posted videos in the archive | `list_videos` with `sort: "recent"` |
 | One creator's best videos | `list_videos` with `creator` |
 | Videos made a certain way (a UGC selfie, an app mockup, a hook tactic, a tone) | `list_videos` with `visual_format`, `hook_tactic`, `tone`, `emotional_trigger`, `talent`, `awareness` or `asset_type`. Only videos the classifier has read match; each card shows its own labels |
 | What worked for one app or brand: its hooks, formats, creators | `get_brand`, then `list_videos` with `brand` |
@@ -41,6 +42,8 @@ closed list, so a topic like "home decor" is a `search`, with no `niche`.
 | One video's full hook and description (lists already carry the hook), and `how_its_built`, a note on how a classified video is made | `get_video` |
 | Which niches or formats exist, and how many videos each has | `list_niches`, `list_formats` |
 | The user's team's saved videos | `list_saved_videos` |
+| New videos from the creators the user follows | `list_followed_videos` |
+| Save a video, put it on a board, follow its creator (only when asked) | `save_video`, `add_video_to_board`, `follow_creator` |
 
 Page with `offset` (use the returned `nextOffset`). A null `nextOffset` means
 there is no further page for this account: narrow with filters or search

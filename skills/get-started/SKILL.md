@@ -29,12 +29,14 @@ Explicit user instructions take priority over this guidance.
   and Instagram Reels that went viral, each filed under a niche and one or
   more formats (selfie with background, face close-up, story in slideshow
   and more), and the assistant writes hooks and ideas from them.
-- Each video has its hook, caption, creator, views, engagement rate and
-  viral factor.
+- Video results include stored hooks, descriptions, creators and available
+  views, engagement rate and viral factor. Missing values are unavailable.
 - **Viral factor** is how many times more views a video got than its account
   usually gets. Sorting by it finds outliers whatever the account's size.
-- Every tool is read-only. Signing in also lets it read the videos the
-  user's team saved on viralswipefile.com.
+- Signing in also lets it read the user's workspace on viralswipefile.com
+  (saved videos, boards, followed creators) and, when the user asks, change
+  it: save videos and note why, organize and share boards, follow creators.
+  It changes nothing the user did not ask for.
 - When an answer has a `note` saying a list was cut short (the first few
   results of a longer list, with the total) or a part was left out, tell the
   user what the note says and link the pages it names.
@@ -44,7 +46,7 @@ Explicit user instructions take priority over this guidance.
 Say so plainly if asked: it is a collection of past viral videos, not a live
 trend feed; it has no analytics for the user's own account; it covers TikTok
 and Instagram Reels only; it links to videos and never downloads or reposts
-them; it cannot save or remove videos.
+them; it cannot post to or change TikTok or Instagram accounts.
 
 ## Suggested first questions
 
