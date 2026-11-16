@@ -84,8 +84,8 @@ your workspace.
 The plugin talks to one server, `viralswipefile.com`. When your assistant
 calls a tool, the tool's arguments, such as a niche, a format or a search
 term, are sent to that server. Viral Swipe File counts each call (except
-`list_niches`, `list_formats`, `list_boards`, `list_workspaces` and the write
-tools) against your team's usage, with the AI
+`list_niches`, `list_formats`, `list_boards`, `list_workspaces`, `switch_workspace`,
+`get_saved_video`, `get_usage` and the write tools) against your team's usage, with the AI
 client's name, and records every call in its product
 analytics (PostHog): the tool name, its arguments (an argument containing an
 email address or a phone or card number is replaced first), timing, how the
