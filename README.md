@@ -1,9 +1,9 @@
 # Viral Swipe File plugin
 
-Know what to post next on TikTok and Instagram Reels. This plugin connects
-Claude, ChatGPT, Codex, Cursor and Grok to a curated library of short-form
-videos that went viral, filed by niche and format, so your assistant writes
-hooks and content ideas from real posts. Each video comes with its hook,
+A viral video library for your AI agent. This plugin connects Claude, ChatGPT,
+Codex, Cursor and Grok to viral TikToks and Instagram Reels, filed by niche
+and format, so your assistant finds viral videos, reads their viral hooks and
+writes video ideas and content ideas from real posts. Each video comes with its hook,
 caption, views, engagement and viral factor, and a link to watch it.
 
 [Viral Swipe File](https://viralswipefile.com) files each video under a niche
