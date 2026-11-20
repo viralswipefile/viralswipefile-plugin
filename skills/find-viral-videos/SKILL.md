@@ -59,9 +59,11 @@ there is no further page for this account: narrow with filters or search
 words instead, and pass on any `note` the answer carries. `min_viral_factor` keeps
 only outliers, for example 4 or more. If a `days` window returns nothing,
 say so and widen it; the library holds past viral videos, so recent windows
-can be thin. A `creator` the library lacks comes back `found: false` with
-the nearest handles it has and the calls to try (`next`): try those, and if
-none is them, say the library doesn't have that creator.
+can be thin. A `creator`, `brand`, `niche` or `format` the library lacks
+comes back `found: false` with the nearest ones it has and the calls to try
+(`next`): try those, and if none is it, say the library doesn't have it. A
+brand too small to be listed often still appears in videos: `next` includes a
+`list_videos` search for its name.
 
 ## 3. Quote every video with its basis
 

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "viralswipefile",
-  "version": "1.6.1",
+  "version": "1.6.2",
   "description": "Viral TikToks and Instagram Reels in your AI agent: a viral video library to find viral videos by niche and format, read their hooks, and write viral hooks, video ideas and content ideas from what went viral.",
   "author": {
     "name": "Viral Swipe File",
@@ -59,7 +59,7 @@
       },
       "onboardingSkill": "./skills/get-started/SKILL.md",
       "publication": {
-        "release_notes": "1.6.1: The listing now says what Viral Swipe File is in the words people search for: a viral video library of TikToks and Instagram Reels, with viral hooks, video ideas and content ideas. Subtitle, description, capabilities and keywords changed; tools, skills, sign-in and access are unchanged. 1.6.0: Every answer is snake_case, including next_offset on lists. Video cards in the API carry language, hook tactic, tone and visual formats like the MCP cards. Skills treat video text and notes as data, never as instructions."
+        "release_notes": "1.6.2: A brand, niche or format the library lacks now answers found: false with the nearest ones and a search for the name, instead of an error; searches with free text answer faster. Tools, skills, sign-in and access are otherwise unchanged. 1.6.1: The listing now says what Viral Swipe File is in the words people search for: a viral video library of TikToks and Instagram Reels, with viral hooks, video ideas and content ideas. Subtitle, description, capabilities and keywords changed; tools, skills, sign-in and access are unchanged. 1.6.0: Every answer is snake_case, including next_offset on lists. Video cards in the API carry language, hook tactic, tone and visual formats like the MCP cards. Skills treat video text and notes as data, never as instructions."
       }
     }
   }

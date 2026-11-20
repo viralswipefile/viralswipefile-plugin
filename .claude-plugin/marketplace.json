@@ -11,7 +11,7 @@
       "name": "viralswipefile",
       "source": "./",
       "description": "Viral TikToks and Instagram Reels in your AI agent: a viral video library to find viral videos by niche and format, read their hooks, and write viral hooks, video ideas and content ideas from what went viral.",
-      "version": "1.6.1"
+      "version": "1.6.2"
     }
   ]
 }
