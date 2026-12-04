@@ -86,29 +86,15 @@ your workspace.
 
 The plugin talks to one server, `viralswipefile.com`. When your assistant
 calls a tool, the tool's arguments, such as a niche, a format or a search
-term, are sent to that server. Viral Swipe File counts each call (except
-`list_niches`, `list_formats`, `list_boards`, `list_workspaces`, `switch_workspace`,
-`get_saved_video`, `get_my_brand`, `get_usage` and the write tools) against your team's usage, with the AI
-client's name, and records every call in its product
-analytics (PostHog): the tool name, the shape of its arguments, timing, how
-the call turned out (how many results, or that nothing matched, the call was
-refused or it failed), errors (an error message built from what the assistant
-sent, such as a refusal, only as its length), your account identifier and the
-AI client's name and version. Of the arguments it keeps only fixed values:
-ids, a language by its two-letter code, a choice from a set list such as a
-sort order, numbers (one of six digits or more is replaced), yes-or-no
-options, how many items a list held, and a workspace by its id, never its
-name. A search term, or a niche, format, brand, visual format, creator's
-handle or name, is kept only when it is short (four words and 40 characters
-at most, hyphens, underscores and dots counting as word breaks, no link or
-web address), with anything that looks like an email address or a phone or
-card number replaced. Everything else you or the assistant wrote (a note, a
-board's name, your brand's name, site and notes, a link, a longer search) is
-recorded only as its length. Calls are grouped into sessions by account, a
-new one after 30 minutes without a call; the conversation id an assistant
-sends is never recorded or used, and the AI model it uses is not recorded. It does not record what
-the tool returned, only how many results. Nothing else from your conversation
-or your machine is sent. See the [privacy
+term, are sent to that server. Viral Swipe File counts billable calls against
+your team's usage and logs basic operational telemetry in its product
+analytics (PostHog) — the tool name, non-sensitive parameters (free-form text
+such as notes, board names, brand notes and long queries is omitted), timing,
+outcome, error status, the AI client's name and version, and your account
+identifier — to run, rate-limit and improve the service. It does not record
+the rest of your conversation or the results it sends back, and nothing from
+your machine is sent. Call logs are kept up to 24 months, or sooner if you
+delete your account. See the [privacy
 policy](https://viralswipefile.com/privacy).
 
 ## Scope

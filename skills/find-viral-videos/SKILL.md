@@ -45,7 +45,7 @@ closed list, so a topic like "home decor" is a `search`, with no `niche`.
 | Most-viewed rather than most outsized | `list_videos` with `sort: "views"` |
 | Most recently posted videos in the archive | `list_videos` with `sort: "recent"` |
 | One creator's best videos | `list_videos` with `creator` |
-| Videos made a certain way (a UGC selfie, an app mockup, a hook tactic, a tone) | `list_videos` with `visual_format`, `hook_tactic`, `tone`, `emotional_trigger`, `talent`, `awareness` or `asset_type`. Only videos the classifier has read match; each card shows its own labels |
+| Videos made a certain way (a UGC selfie, an app mockup, a hook tactic, a tone) | `list_videos` with `visual_format`, `hook_tactic`, `tone`, `emotional_trigger`, `talent`, `awareness` or `asset_type`. Matches videos with those creative tags; each card shows its own labels |
 | What worked for one app or brand: its hooks, formats, creators | `get_brand`, then `list_videos` with `brand` |
 | Which apps and brands the library covers | `list_brands` |
 | One video's full hook and description (lists already carry the hook), `how_its_built`, a note on how the video is made, and `breakdown`, its scenes and a remix spec (its own hook and captions) to remake it | `get_video` |
