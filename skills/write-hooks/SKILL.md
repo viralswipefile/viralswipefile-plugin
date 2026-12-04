@@ -7,9 +7,12 @@ description: Write new hooks, scripts or video ideas for TikTok or Instagram Ree
 
 Explicit user instructions take priority over this workflow.
 
-1. **Pin the brief.** What the user sells or posts, who it is for, the
-   platform, and the niche. If the niche is unclear, ask, or pick the closest
-   one from `list_niches` and say which.
+1. **Pin the brief.** Call `get_my_brand` first: when `set_up` is true it
+   holds what the user sells, who buys it and how it sounds, and its niche;
+   write for that brand unless the user names another. Otherwise ask what
+   they sell or post, who it is for, the platform and the niche, and offer
+   to keep the answer with `update_my_brand` for next time. If the niche is
+   unclear, pick the closest one from `list_niches` and say which.
 2. **Read the evidence.** `list_videos` in that niche sorted by viral factor
    (20 is a good sample). Add a `format` when the user named one. If the niche
    is thin, read an adjacent niche too and say so.

@@ -1,6 +1,6 @@
 {
   "name": "viralswipefile",
-  "description": "Viral video library for Claude: viral TikToks and Instagram Reels with their hooks, video ideas and content ideas by niche and format, from Viral Swipe File.",
+  "description": "Content strategy for Claude Code: video ideas, hooks, scripts and competitor breakdowns from Viral Swipe File's library of viral TikToks and Instagram Reels, over MCP.",
   "owner": {
     "name": "Viral Swipe File",
     "email": "hello@viralswipefile.com",
@@ -10,8 +10,8 @@
     {
       "name": "viralswipefile",
       "source": "./",
-      "description": "Viral TikToks and Instagram Reels in your AI agent: a viral video library to find viral videos by niche and format, read their hooks, and write viral hooks, video ideas and content ideas from what went viral.",
-      "version": "1.6.2"
+      "description": "Content strategy in your AI agent: video ideas, hooks, scripts, content calendars and creator and competitor breakdowns, built on a library of viral TikToks and Instagram Reels filed by niche and format.",
+      "version": "1.8.0"
     }
   ]
 }

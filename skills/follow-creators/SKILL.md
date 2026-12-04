@@ -7,13 +7,18 @@ description: Follow TikTok and Instagram creators in the Viral Swipe File librar
 
 Explicit user instructions take priority over this workflow.
 
-1. **Find the creator.** Follows take a handle the library has. If the user
-   gives a name rather than a handle, call `search_library` with it and use
-   the creator's handle from the results. Only creators with videos in the
-   library can be followed; if there is none, say so and offer creators in
-   the same niche from `list_videos`.
-2. **Follow.** Call `follow_creator` with the handle (and `platform` when the
-   handle is on both). It acts in the current workspace; for one client among
+1. **Find the creator.** Follows take a handle the library has, or a link
+   that names one: a TikTok or Instagram profile, a TikTok video, an
+   Instagram post or reel the library holds, or the creator's page on Viral
+   Swipe File. Pass a link the user pasted as it is. If the user gives a name
+   rather than a handle, call `search_library` with it and use the creator's
+   handle from the results. A TikTok short link (vm.tiktok.com) names nobody:
+   ask for the profile link. Only creators with videos in the library can be
+   followed; if there is none, `follow_creator` follows nobody and names the
+   library's closest handles and where to browse its creators in the app:
+   relay those, or offer creators in the same niche from `list_videos`.
+2. **Follow.** Call `follow_creator` with the handle or link (and `platform`
+   when a handle is on both). It acts in the current workspace; for one client among
    several, pass its `workspace` (`list_workspaces` lists them). Say how many
    creators the organization follows and its cap, as the answer gives them.
 3. **Catch up.** Call `list_followed_videos` for the newest library videos

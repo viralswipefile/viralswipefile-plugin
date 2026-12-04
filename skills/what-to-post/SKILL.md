@@ -9,8 +9,10 @@ Explicit user instructions take priority over this workflow.
 
 1. **Pin who it is for.** The client, brand or account, its niche, its
    platform and audience, and how many ideas the user wants (5 by default).
-   For several clients, run the steps once per client and keep the answers
-   apart.
+   `get_my_brand` holds the user's own brand (what it sells, who buys it, how
+   it sounds) when one is saved; an agency keeps one per client workspace
+   (`workspace`). For several clients, run the steps once per client and
+   keep the answers apart.
 2. **Resolve the niche** with `search_library` or `list_niches`. If two
    niches fit, say which one you used; if the niche is thin, read an
    adjacent one too and say so.

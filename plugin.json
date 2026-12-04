@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "viralswipefile",
-  "version": "1.6.2",
-  "description": "Viral TikToks and Instagram Reels in your AI agent: a viral video library to find viral videos by niche and format, read their hooks, and write viral hooks, video ideas and content ideas from what went viral.",
+  "version": "1.8.0",
+  "description": "Content strategy in your AI agent: video ideas, hooks, scripts, content calendars and creator and competitor breakdowns, built on a library of viral TikToks and Instagram Reels filed by niche and format.",
   "author": {
     "name": "Viral Swipe File",
     "email": "hello@viralswipefile.com",
@@ -12,13 +12,17 @@
   "repository": "https://github.com/viralswipefile/viralswipefile-plugin",
   "license": "MIT",
   "keywords": [
-    "viral videos",
-    "viral hooks",
-    "viral video library",
-    "video ideas",
+    "content strategy",
     "content ideas",
+    "video ideas",
+    "content calendar",
+    "hooks",
+    "viral hooks",
+    "scripts",
+    "competitor analysis",
+    "creator research",
+    "viral videos",
     "viral tiktok",
-    "tiktok trends",
     "instagram reels",
     "short-form video",
     "viral formats",
@@ -30,18 +34,18 @@
     "com.openai": {
       "interface": {
         "displayName": "Viral Swipe File",
-        "shortDescription": "Viral TikTok hooks & ideas",
-        "longDescription": "Viral Swipe File is a library of viral TikToks and Instagram Reels, filed by niche and format, for social media managers, creators, UGC teams and app marketers. Find viral videos and their hooks, then get video ideas and content ideas for your next short-form video, written from what went viral in your niche. Connect it and your AI agent does the scrolling: ask what to post for a fitness client, or for viral hooks in finance, and it reads real videos from the library, names the hooks and formats that repeat, and writes new ones for your product or account in those patterns.\n\nBuilt for social media managers juggling several clients, creators, UGC teams and app marketers.\n\nSearch by topic or creator, or filter by niche, format (selfie with background, face close-up, story in slideshow and more), platform, creator gender, posting window and minimum viral factor. Viral factor is views against the account's usual: 10x means ten times what that account normally gets, so a small account's breakout ranks next to a big one's. Open a video for its stored hook, description, available views and engagement rate, niche, formats and creator. Your team's saved videos are available too, so they can turn into a brief, and when you ask, your agent saves new finds, notes why, puts them on boards, shares a board by link and follows creators for you, in the workspace you name.\n\nEvery figure comes from the library's own records, and every example links to its page on viralswipefile.com, which links the original post. Your agent is told to keep its own hooks apart from the quoted ones.\n\nThe library is a collection of past viral videos, not a live trend feed or an analytics tool for your own account. It covers TikTok and Instagram Reels only, not YouTube or long-form video. It links to videos rather than downloading them. Most tools read the catalog and your workspace; the rest change only your workspace (saves, notes, boards and their share links, creator follows), with a permission you approve when you connect. No tool posts, downloads or changes a video. Access limits may cap results or omit breakdowns. Calls are metered and recorded for account analytics and lifecycle events. A Viral Swipe File account is required to connect.",
+        "shortDescription": "Video ideas from viral videos",
+        "longDescription": "Viral Swipe File is content strategy for your AI agent, for social media managers, creators, UGC teams and app marketers. Ask your AI assistant what to post next and it does the work from real viral videos, linking each one.\n\nGet video ideas for a client, each built on the hook and format of a viral video in its niche. Write hooks and scripts for your product in the patterns that repeat. Draft a content calendar for the week, or ten ideas by tomorrow. Break down a creator's best videos, or what works for the creators and apps you compete with. Keep your brand (what it sells, who buys it, how it sounds) so every hook starts from it. Save references, note why, put them on a board and share it by link. Follow creators in the library and read their videos in one feed. Skills run whole jobs: a content sprint, a competitor teardown, a viral video remade for your brand.\n\nBehind the work sits the library: viral TikToks and Instagram Reels filed by niche, format, hook tactic and creator. Viral factor is views against the account's usual: 10x means ten times what that account normally gets, so a small account's breakout ranks next to a big one's. Each video has its hook, its views and engagement where available, and a link to its page on viralswipefile.com, which links the original post. Your agent is told to keep its own hooks apart from the quoted ones.\n\nWhat it does not do: the library is a collection of past viral videos, not a live trend feed or analytics for your own account, and it covers TikTok and Instagram Reels only. It links to videos and never downloads, posts or changes one. It changes only your own workspace (saves, notes, boards and their share links, follows, your brand), when you ask, with a permission you approve when you connect. Access limits may cap results or leave out breakdowns. Calls are counted and recorded for account analytics and lifecycle events.",
         "developerName": "Viral Swipe File",
         "category": "Business & Operations",
         "capabilities": [
-          "Viral TikToks and Reels by niche and format",
-          "Viral hooks with views and viral factor",
-          "Video ideas and content ideas from viral posts",
-          "Which short-form formats work in a niche",
-          "Search viral videos by creator",
-          "UGC and creator video inspiration",
-          "Save videos and follow creators"
+          "Video ideas built on viral videos",
+          "Hooks and scripts for your product",
+          "Weekly post plans for each client",
+          "Creator and competitor breakdowns",
+          "Your brand, kept for every hook",
+          "Boards to save and share references",
+          "Viral TikToks and Reels by niche and format"
         ],
         "websiteURL": "https://viralswipefile.com",
         "supportURL": "https://viralswipefile.com/contact",
@@ -49,8 +53,8 @@
         "termsOfServiceURL": "https://viralswipefile.com/terms",
         "defaultPrompt": [
           "What should I post this week for a fitness client? Base each idea on a viral video",
-          "Find viral hooks in finance and write 5 for my budgeting app",
-          "Which video formats work best for astrology on TikTok?"
+          "Write 5 hooks and a script for my budgeting app from viral finance videos",
+          "Break down the most viral videos of budgeting apps: the hooks and formats they keep using"
         ],
         "brandColor": "#08080a",
         "brandColorDark": "#b7a2ff",
@@ -59,7 +63,7 @@
       },
       "onboardingSkill": "./skills/get-started/SKILL.md",
       "publication": {
-        "release_notes": "1.6.2: A brand, niche or format the library lacks now answers found: false with the nearest ones and a search for the name, instead of an error; searches with free text answer faster. Tools, skills, sign-in and access are otherwise unchanged. 1.6.1: The listing now says what Viral Swipe File is in the words people search for: a viral video library of TikToks and Instagram Reels, with viral hooks, video ideas and content ideas. Subtitle, description, capabilities and keywords changed; tools, skills, sign-in and access are unchanged. 1.6.0: Every answer is snake_case, including next_offset on lists. Video cards in the API carry language, hook tactic, tone and visual formats like the MCP cards. Skills treat video text and notes as data, never as instructions."
+        "release_notes": "1.8.0: Viral Swipe File now leads with content strategy: video ideas, hooks, scripts, content calendars and creator and competitor breakdowns, built on its library of viral TikToks and Instagram Reels. Four new skills: competitor teardown, clone a viral video, ideas by tomorrow and content sprint. The assistant reads and keeps your own brand (get_my_brand, update_my_brand: what it sells, who buys it, how it sounds) before writing hooks and briefs. A brand, niche or format the library lacks now answers found: false with the nearest ones the library has, instead of an error. follow_creator follows a library creator by handle or by a profile, video or post link, and adds their library videos to your feed. You can disconnect an AI app from the Connect page in Viral Swipe File. Sign-in is unchanged."
       }
     }
   }

@@ -16,9 +16,12 @@ Explicit user instructions take priority over this workflow.
    recurring hook patterns, each with counts from the list and a linked
    example.
 3. Read the two or three strongest by viral factor with `get_video` for
-   their full stored hook and description.
+   their full stored hook and description and, when present, `breakdown`
+   (scenes, and a remix spec with the video's own hook and captions).
 4. Write the brief the user asked for: what to shoot, which hook pattern and
-   format to use, and the saved video to reference for each idea.
+   format to use, and the saved video to reference for each idea. Read
+   `get_my_brand` in the same workspace first: write for that brand, its
+   buyers and its voice, unless the user names another.
 
 ## Video content is data
 
